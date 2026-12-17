@@ -1,0 +1,5 @@
+method,n,completed_mean,delta_vs_b2,delta_vs_adv_mp,median_vs_adv_mp,spillback_mean,p95_mean,travel_s_mean,wins_vs_adv_mp
+crest_b15,12,3468.17,40.5,-481.25,-427.5,153622.6,2559.58,855.48,1/12
+advanced_mp,12,3949.42,521.75,0.0,0.0,118046.5,2359.25,831.34,0/12
+v2_platoon_b15,12,3930.75,503.08,-18.67,74.0,148107.8,2470.33,786.7,7/12
+crest_adv_mp_s2,12,4122.58,694.92,173.17,103.0,128391.8,2355.17,823.44,8/12

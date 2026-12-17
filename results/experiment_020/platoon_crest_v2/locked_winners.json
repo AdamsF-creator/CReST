@@ -1,0 +1,11 @@
+{
+  "locked_from": "val_learn_6 + val_learn_7 (D0 & D10), 24/24 VERIFIED, zero test leakage",
+  "path_a_winner": "v2_platoon_b15",
+  "path_b_winner": "crest_adv_mp_s2",
+  "heldout_baseline": "advanced_mp",
+  "val_summary": {
+    "advanced_mp": {"comp": 3616.25, "spill": 125293.75, "p95": 2402.5},
+    "v2_platoon_b15": {"comp": 3798.25, "spill": 150051.25, "p95": 2465.125, "wins_vs_adv_mp": "4/4"},
+    "crest_adv_mp_s2": {"comp": 3793.25, "spill": 138015.75, "p95": 2390.5, "wins_vs_adv_mp": "4/4"}
+  }
+}

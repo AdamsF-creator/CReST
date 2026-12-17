@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "experiment": "001_delay_mechanism_exploratory",
+  "source_roadnet": "../CoLLMLight/data/Synthetic/4_4/roadnet_4_4.json",
+  "source_flow": "../CoLLMLight/data/Synthetic/4_4/anon_4_4_synthetic_8000.json",
+  "simulation_seconds": 3600,
+  "warmup_seconds": 600,
+  "seeds": [11, 42, 1024],
+  "demand_seed": 20261209,
+  "scenarios": ["low", "original", "pulse"],
+  "decision_seconds": 35,
+  "transition_seconds": 5,
+  "green_seconds": 30,
+  "message_period_seconds": 1,
+  "incoming_detector_m": 100.0,
+  "outgoing_detector_m": 20.0,
+  "stopline_zone_m": 10.0,
+  "stopped_speed_mps": 0.1,
+  "lane_change": true,
+  "conditions": [
+    {"name": "cache_D0", "method": "cache", "delay_min": 0, "delay_max": 0},
+    {"name": "cache_D1", "method": "cache", "delay_min": 1, "delay_max": 1},
+    {"name": "cache_D5", "method": "cache", "delay_min": 5, "delay_max": 5},
+    {"name": "cache_D10", "method": "cache", "delay_min": 10, "delay_max": 10},
+    {"name": "cache_D30", "method": "cache", "delay_min": 30, "delay_max": 30},
+    {"name": "ledger_D10", "method": "ledger", "delay_min": 10, "delay_max": 10},
+    {"name": "ledger_D30", "method": "ledger", "delay_min": 30, "delay_max": 30},
+    {"name": "local_only", "method": "local_only", "delay_min": 0, "delay_max": 0}
+  ],
+  "case_timeout_seconds": 180,
+  "total_timeout_seconds": 3600
+}

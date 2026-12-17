@@ -1,0 +1,6 @@
+numpy>=1.21
+matplotlib>=3.7
+
+# Optional dependencies for full CityFlow simulation & MARL baseline retraining:
+# cityflow
+# torch>=2.0
